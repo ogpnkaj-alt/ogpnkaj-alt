@@ -1,16 +1,18 @@
-## Hi there 👋
+# Astroly.in ✦ Vedic astrology, calmly decoded
 
-<!--
-**ogpnkaj-alt/ogpnkaj-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Astroly](https://astroly.in) is an Indian Vedic astrology platform with free jyotish tools and private chat with astrologers.
 
-Here are some ideas to get you started:
+### Free tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Free Janam Kundli](https://astroly.in/kundali/) – Lagna (D1) and Navamsa (D9) charts, Rashi, Nakshatra, Vimshottari Dasha, Manglik check and PDF
+- [Kundli Matching](https://astroly.in/kundali/milan/) – 36 Guna Ashtakoot Milan for marriage
+- [Today's Horoscope](https://astroly.in/horoscope/) and [आज का राशिफल](https://astroly.in/rashifal/) – all 12 signs, updated daily
+- [Daily Panchang](https://astroly.in/panchang/) – tithi, nakshatra, Rahu Kaal and shubh muhurat
+- [Numerology Calculator](https://astroly.in/numerology/) – Mulank, Bhagyank and name number
+- [30 Astrology Calculators](https://astroly.in/astrology-calculators/) – kundli, dosha, dasha and more
+
+### Talk to an astrologer
+
+[Chat with an astrologer online](https://astroly.in/astrologers/) about love, marriage, career or money. Your first minute is free.
+
+Website: https://astroly.in
